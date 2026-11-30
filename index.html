@@ -630,7 +630,45 @@
     .voice-grid{grid-template-columns:repeat(3,1fr) !important; gap:10px !important;}
     .voice-photo{aspect-ratio:auto !important; height:30mm;}
     footer{break-inside:avoid; page-break-inside:avoid; padding-bottom:0 !important;}
-  }</style>
+  }
+  /* ファーストビュー：電話を主役に、広告と同じ条件を一番上に（2026-11-30） */
+  .hero-offer{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:0 0 18px;}
+  .hero-offer .ho{background:var(--white); border:1px solid var(--line); border-radius:10px; padding:10px 6px; text-align:center; line-height:1.35;}
+  .hero-offer .ho-k{display:block; font-size:12px; color:var(--ink-soft); font-weight:700;}
+  .hero-offer .ho-v{display:block; font-size:19px; font-weight:700; color:var(--accent-dark); margin-top:3px;}
+  @media(max-width:480px){ .hero-offer .ho-v{font-size:16px;} }
+  @media(max-width:380px){ .hero-offer{gap:6px;} .hero-offer .ho{padding:9px 3px;} .hero-offer .ho-k{font-size:10.5px;} .hero-offer .ho-v{font-size:14.5px;} }
+  .btn-hero-tel{flex-direction:column; gap:2px; padding:13px 28px; font-size:17px; min-width:320px; line-height:1.35; background:var(--accent); color:#fff;}
+  .btn-hero-tel:hover{background:var(--accent-dark);}
+  .btn-hero-tel .ht-num{font-size:14px; letter-spacing:.05em;}
+  @media(max-width:480px){ .btn-hero-tel{width:100%; min-width:0; padding:13px 12px;} }
+  .hero-tel-note{font-size:13.5px; font-weight:700; color:var(--ink); margin:-12px 0 14px;}
+  .hero-ctas-small .btn.btn-line-sm{background:#06C755; border-color:#06C755; color:#fff;}
+  .hero-ctas-small .btn.btn-line-sm:hover{background:#05a648; border-color:#05a648; color:#fff;}
+  @media(max-width:480px){ .hero-ctas-small .btn{flex:1 1 0; padding:10px 6px;} }
+  .hero p.lead.lead-after{font-size:14.5px; margin:0 0 16px;}
+  @media(max-width:640px){ .hero-tel-note{text-align:center;} }
+  /* ページ途中の短い問い合わせ枠 */
+  .mid-cta{margin:36px auto 0; max-width:760px; background:var(--white); border:1px solid var(--line); border-radius:14px; padding:20px 18px; text-align:center;}
+  .mid-cta .mc-lead{font-weight:700; font-size:15.5px; color:var(--ink); margin-bottom:12px; line-height:1.6;}
+  .mid-cta .mc-btns{display:flex; flex-wrap:wrap; gap:10px; justify-content:center;}
+  .mid-cta .mc-btns .btn{padding:12px 18px; font-size:14px;}
+  .mid-cta .mc-btns .btn-primary{color:#fff;}
+  .mid-cta .mc-sub{margin-top:10px; font-size:12.5px; color:var(--ink-soft); line-height:1.7;}
+  @media(max-width:480px){ .mid-cta{padding:18px 14px;} .mid-cta .mc-btns{gap:8px;} .mid-cta .mc-btns .btn{flex:1 1 0; padding:11px 6px; font-size:13px;} .mid-cta .mc-btns .btn-primary{flex:1 1 100%; padding:13px 6px; font-size:15px;} }
+
+  .hero-offer .ho{background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.22); border-radius:4px;}
+  .hero-offer .ho-k{color:#AEB4C6;}
+  .hero-offer .ho-v{color:var(--gold-light); white-space:nowrap;}
+  @media(max-width:480px){ .hero-offer .ho-v{font-size:15px;} }
+  @media(max-width:380px){ .hero-offer .ho-v{font-size:13.5px;} }
+  .btn-hero-tel{color:#2A2213;}
+  .btn-hero-tel:hover{color:#fff;}
+  .hero-tel-note{color:#E7EAF2;}
+  .mid-cta{border-radius:4px;}
+  .mid-cta .mc-btns .btn-primary{color:#2A2213;}
+  .mid-cta .mc-btns .btn-primary:hover{color:#fff;}
+</style>
 <!-- Microsoft Clarity（スクロール・クリックの分析） -->
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -666,23 +704,23 @@
     <div class="hero-copy">
       <span class="eyebrow">加西市・北播磨の遺品整理</span>
       <h1><span class="nb">離れて暮らすご家族の</span><br><span class="nb">遺品整理を、</span><br><span class="nb">地元・加西の<span class="hl">ここのは</span>が</span><br><span class="nb">丁寧にお手伝いします。</span></h1>
-      <p class="lead">
+      <div class="hero-offer"><div class="ho"><span class="ho-k">1K・1DK</span><span class="ho-v">45,000円〜</span></div><div class="ho"><span class="ho-k">遠方の方は</span><span class="ho-v">立ち会い不要</span></div><div class="ho"><span class="ho-k">見積り・出張費</span><span class="ho-v">無料</span></div></div>
+      <div class="hero-ctas">
+        <a href="tel:07085816921" onclick="return gtagReportCallConversion(this.href);" class="btn btn-hero-tel">📞 今すぐ電話で相談<span class="ht-num">070-8581-6921</span></a>
+      </div>
+      <p class="hero-tel-note"><span class="nb">今日・明日の対応可否は、</span><span class="nb">お電話でお答えします。</span></p>
+      <div class="hero-ctas-small">
+        <a href="https://lin.ee/auAzwZU" target="_blank" rel="noopener" onclick="gtagReportLineConversion();" class="btn btn-line-sm">💬 LINEで写真見積り</a>
+        <a href="#form" class="btn">✎ フォームで相談</a>
+      </div>
+      <p class="lead lead-after">
         <span class="nb">大切な品は一つひとつ</span><span class="nb">確認しながら仕分けします。</span><br>
-        <span class="nb">遠方の方は、</span><span class="nb">立ち会いなしでも対応します。</span><br>
         <span class="nb">加西市・小野市・加東市・</span><span class="nb">西脇市・三木市など、</span><span class="nb">北播磨の遺品整理を承ります。</span>
       </p>
-      <div class="hero-ctas">
-        <a href="https://lin.ee/auAzwZU" target="_blank" rel="noopener" onclick="gtagReportLineConversion();" class="btn btn-line btn-hero-line">💬 LINEで相談・写真でお見積り</a>
-      </div>
-      <p class="hero-line-note">友だち追加だけでもOK。写真を送るだけで、おおよその金額をお伝えします。</p>
-      <div class="hero-ctas-small">
-        <a href="tel:07085816921" onclick="return gtagReportCallConversion(this.href);" class="btn">📞 電話で相談</a>
-        <a href="#form" class="btn">✎ フォームで相談</a>
-      </div>      <div class="hero-note">
-        <span>お見積り・出張費無料</span>
-        <span>立ち会い不要</span>
+      <div class="hero-note">
         <span>供養・お焚き上げ対応</span>
         <span>補助金の申請サポート</span>
+        <span>女性スタッフ在籍</span>
       </div>
     </div>
     <div>
@@ -748,7 +786,7 @@
       </div>
       <div class="reason">
         <h3><span class="num">03</span><span class="ttl"><span class="nb">提携のお寺で</span><span class="nb">供養・お焚き上げ</span></span></h3>
-        <p>仏壇・人形・写真など、そのまま処分しにくい品は、提携のお寺で供養・お焚き上げを行えます。</p>
+        <p>仏壇・人形・写真など、そのまま処分しにくい品は、<span class="nb">提携のお寺で</span><span class="nb">供養・お焚き上げを</span><span class="nb">行えます。</span></p>
       </div>
       <div class="reason">
         <h3><span class="num">04</span><span class="ttl"><span class="nb">遠方の方は</span><span class="nb">立ち会いなしでも対応</span></span></h3>
@@ -762,6 +800,15 @@
         <h3><span class="num">06</span><span class="ttl"><span class="nb">相続・不動産の</span><span class="nb">ご相談も</span></span></h3>
         <p>相続の手続きや、ご実家の売却・活用についても、必要に応じて専門家をご紹介します。</p>
       </div>
+    </div>
+      <div class="mid-cta">
+      <p class="mc-lead"><span class="nb">今日・明日の対応可否は、</span><span class="nb">お電話でお答えします。</span></p>
+      <div class="mc-btns">
+        <a href="tel:07085816921" onclick="return gtagReportCallConversion(this.href);" class="btn btn-primary">📞 電話で相談する</a>
+        <a href="https://lin.ee/auAzwZU" target="_blank" rel="noopener" onclick="gtagReportLineConversion();" class="btn btn-line">💬 LINEで相談</a>
+        <a href="#form" class="btn btn-outline">✎ フォームで相談</a>
+      </div>
+      <p class="mc-sub"><span class="nb">お見積り・出張費は無料。</span><span class="nb">お見積り後のお断りも大丈夫です。</span></p>
     </div>
   </div>
 </section>
@@ -805,6 +852,15 @@
       </div>
     </div>
     </details>
+      <div class="mid-cta">
+      <p class="mc-lead"><span class="nb">ご実家の量がどのくらいか、</span><span class="nb">お気軽にご相談ください。</span></p>
+      <div class="mc-btns">
+        <a href="tel:07085816921" onclick="return gtagReportCallConversion(this.href);" class="btn btn-primary">📞 電話で相談する</a>
+        <a href="https://lin.ee/auAzwZU" target="_blank" rel="noopener" onclick="gtagReportLineConversion();" class="btn btn-line">💬 LINEで相談</a>
+        <a href="#form" class="btn btn-outline">✎ フォームで相談</a>
+      </div>
+      <p class="mc-sub"><span class="nb">LINEで写真を送っていただくと、</span><span class="nb">おおよその金額をお伝えします。</span></p>
+    </div>
   </div>
 </section>
 
@@ -919,6 +975,15 @@
       </li>
     </ul>
     <div class="pr-photo"><img src="img/img10.jpg" alt="搬出作業中の様子" loading="lazy"></div>
+    </div>
+      <div class="mid-cta">
+      <p class="mc-lead"><span class="nb">今日・明日の対応可否は、</span><span class="nb">お電話でお答えします。</span></p>
+      <div class="mc-btns">
+        <a href="tel:07085816921" onclick="return gtagReportCallConversion(this.href);" class="btn btn-primary">📞 電話で相談する</a>
+        <a href="https://lin.ee/auAzwZU" target="_blank" rel="noopener" onclick="gtagReportLineConversion();" class="btn btn-line">💬 LINEで相談</a>
+        <a href="#form" class="btn btn-outline">✎ フォームで相談</a>
+      </div>
+      <p class="mc-sub"><span class="nb">お見積り・出張費は無料。</span><span class="nb">お見積り後のお断りも大丈夫です。</span></p>
     </div>
   </div>
 </section>
