@@ -575,6 +575,18 @@
   .price-cta .btn-line{padding:15px 22px; font-size:15px; width:100%; max-width:360px;}
   .price-cta .pc-sub{margin-top:12px; font-size:13px;}
   .price-cta .pc-sub a{color:var(--ink-soft); font-weight:700; text-decoration:underline;}
+  /* 料金表の中のLINEボタン（2026-12-01） */
+  table.price .pt-line{display:inline-block; margin-top:8px; padding:7px 12px; border-radius:999px; background:#06C755; color:#fff; font-family:inherit; font-size:12.5px; font-weight:700; text-decoration:none; white-space:nowrap; line-height:1.3;}
+  table.price .pt-line:hover{background:#05a648;}
+  @media(max-width:380px){ table.price .pt-line{padding:7px 9px; font-size:12px;} }
+  @media(max-width:350px){ table.price .pt-line{padding:6px 8px; font-size:11px; white-space:normal;} }
+  /* よくある質問の後半は折りたたむ（2026-12-01） */
+  .more-faq{margin-top:4px;}
+  .more-faq > summary{list-style:none; cursor:pointer; text-align:center; font-weight:700; font-size:14px; color:var(--accent-dark); background:var(--white); border:1px solid var(--line); border-radius:2px; padding:12px 18px; max-width:420px; margin:0 auto;}
+  .more-faq > summary::-webkit-details-marker{display:none;}
+  .more-faq > summary::after{content:" ＋";}
+  .more-faq[open] > summary::after{content:" －";}
+  .more-faq[open] > summary{margin-bottom:12px;}
   /* 大きな事例は折りたたむ */
   .more-cases{margin-top:8px;}
   .more-cases > summary{list-style:none; cursor:pointer; text-align:center; font-weight:700; font-size:14px; color:var(--accent-dark); background:var(--white); border:1px solid var(--line); border-radius:2px; padding:12px 18px; max-width:420px; margin:0 auto;}
@@ -821,7 +833,7 @@
       <p><span class="nb">押入れ1つ・1部屋の整理から、</span><span class="nb">ご実家一軒まで対応しています。</span></p>
     </div>
     <details class="more-cases">
-      <summary>ご実家一軒の遺品整理の事例を見る</summary>
+      <summary><span class="nb">ご実家一軒の遺品整理</span> <span class="nb">35万円</span><span class="nb">（補助金で実質25万円）の事例</span></summary>
     <div class="case-study">
       <div class="case-photos">
         <div class="case-photo">
@@ -893,6 +905,15 @@
       </ul>
       <p class="subsidy-more"><a href="https://kokonoha.jp/hojokin/">対象条件や申請の流れを詳しく見る →</a></p>
     </div>
+      <div class="mid-cta">
+      <p class="mc-lead"><span class="nb">補助金が使えるかどうかも、</span><span class="nb">お見積りの際に無料でお調べします。</span></p>
+      <div class="mc-btns">
+        <a href="tel:07085816921" onclick="return gtagReportCallConversion(this.href);" class="btn btn-primary">📞 電話で相談する</a>
+        <a href="https://lin.ee/auAzwZU" target="_blank" rel="noopener" onclick="gtagReportLineConversion();" class="btn btn-line">💬 LINEで相談</a>
+        <a href="#form" class="btn btn-outline">✎ フォームで相談</a>
+      </div>
+      <p class="mc-sub"><span class="nb">作業前の申請が必要です。</span><span class="nb">お早めにご相談ください。</span></p>
+    </div>
   </div>
 </section>
 
@@ -906,7 +927,7 @@
       <tr><th>広さの目安</th><th>作業時間目安</th><th><span class="nb">料金目安</span><br><span class="nb">（税込）</span></th></tr>
       <tr><td>押入れ・物置・<br>1R半分</td><td>1〜2時間</td><td>25,000円〜</td></tr>
       <tr><td>1K・1DK程度</td><td>2〜4時間</td><td>45,000円〜</td></tr>
-      <tr><td>広いお部屋・<br>ご実家一軒</td><td><span class="nb">物の量に</span><span class="nb">応じて</span></td><td><span class="nb">現地で</span><span class="nb">お見積り</span></td></tr>
+      <tr><td>広いお部屋・<br>ご実家一軒</td><td><span class="nb">物の量に</span><span class="nb">応じて</span></td><td><span class="nb">現地で</span><span class="nb">お見積り</span><br><a href="https://lin.ee/auAzwZU" target="_blank" rel="noopener" onclick="gtagReportLineConversion();" class="pt-line">💬 LINEで相談</a></td></tr>
     </table>
     <p class="price-note">正確な金額は、物の量や作業内容を確認したうえでお見積りします。供養・お焚き上げや形見分けの発送をご希望の場合は、お見積りの際にお伝えください。</p>
     <div class="price-cta">
@@ -1007,16 +1028,18 @@
       <div class="a">はい。提携のお寺で、仏壇・人形・写真などの供養・お焚き上げを行えます。お見積りの際にお伝えください。</div>
     </details>
     <details class="faq-item">
+      <summary>補助金は使えますか？</summary>
+      <div class="a">加西市の空き家で、空き家バンクに登録して売却・賃貸する場合は、「加西市空き家家財道具等処分支援補助金」により、家財の処分や清掃の費用が最大10万円まで補助されます。加西市内の業者による作業が対象で、ここのはも対象業者です。<strong>作業前の申請が必要</strong>なため、お見積りの段階でご相談ください。<br><a href="https://kokonoha.jp/hojokin/" style="color:var(--accent-dark); font-weight:700;">補助金の詳しい条件と申請の流れ →</a><br>加東市の空き家にも、費用の2分の1（上限10万円）の補助金があり、市外の業者も対象です。<br><a href="https://kokonoha.jp/hojokin/kato/" style="color:var(--accent-dark); font-weight:700;">加東市の補助金を詳しく見る →</a></div>
+    </details>
+    <details class="more-faq">
+      <summary>そのほかのご質問を見る（4件）</summary>
+    <details class="faq-item">
       <summary>形見分けの品を、離れて暮らす親族に送ってもらえますか？</summary>
       <div class="a">はい。残したい品を仕分けし、遠方のご家族への発送もお手伝いします。</div>
     </details>
     <details class="faq-item">
       <summary>相続や実家の売却も相談できますか？</summary>
       <div class="a">はい。必要に応じて、相続や不動産の専門家をご紹介します。遺品整理とあわせてお気軽にご相談ください。</div>
-    </details>
-    <details class="faq-item">
-      <summary>補助金は使えますか？</summary>
-      <div class="a">加西市の空き家で、空き家バンクに登録して売却・賃貸する場合は、「加西市空き家家財道具等処分支援補助金」により、家財の処分や清掃の費用が最大10万円まで補助されます。加西市内の業者による作業が対象で、ここのはも対象業者です。<strong>作業前の申請が必要</strong>なため、お見積りの段階でご相談ください。<br><a href="https://kokonoha.jp/hojokin/" style="color:var(--accent-dark); font-weight:700;">補助金の詳しい条件と申請の流れ →</a><br>加東市の空き家にも、費用の2分の1（上限10万円）の補助金があり、市外の業者も対象です。<br><a href="https://kokonoha.jp/hojokin/kato/" style="color:var(--accent-dark); font-weight:700;">加東市の補助金を詳しく見る →</a></div>
     </details>
     <details class="faq-item">
       <summary>お墓の掃除や、実家の草刈りもお願いできますか？</summary>
@@ -1026,34 +1049,7 @@
       <summary>対応エリアを教えてください。</summary>
       <div class="a">加西市・三木市・小野市・西脇市・加東市・多可町・宍粟市・市川町・神河町・福崎町まで、北播磨エリア全域に対応しています。明石市・加古川市にも伺います。出張費はエリアを問わず無料です。<br><a href="https://kokonoha.jp/akashi-kakogawa/" style="color:var(--accent-dark); font-weight:700;">明石・加古川の方はこちら →</a></div>
     </details>
-    <div class="svc-block">
-      <p class="svc-title">あわせてご相談いただけるサービス</p>
-      <div class="svc-links">
-        <a class="svc-card" href="https://kokonoha.jp/">
-          <p class="kw">片付け</p>
-          <h3>空き家・実家の片付け</h3>
-          <p><span class="nb">家一軒まるごとの片付けや、</span><span class="nb">ゴミ屋敷の片付けまで。</span><span class="nb">補助金の申請もお手伝いします。</span></p>
-          <span class="more">片付けのページへ →</span>
-        </a>
-        <a class="svc-card" href="https://kokonoha.jp/kusakari/">
-          <p class="kw">草刈り・庭木</p>
-          <h3>実家の草刈り・庭木の手入れ</h3>
-          <p><span class="nb">空き家になった実家の草刈りや</span><span class="nb">庭木の剪定・伐採。</span><span class="nb">定期管理は毎回10%OFFです。</span></p>
-          <span class="more">草刈りのページへ →</span>
-        </a>
-        <a class="svc-card" href="https://kokonoha.jp/ohaka/">
-          <p class="kw">お墓の管理</p>
-          <h3>お墓の掃除・管理</h3>
-          <p><span class="nb">なかなか行けないお墓の掃除や</span><span class="nb">草刈りを代わりに。</span><span class="nb">年間プランもあります。</span></p>
-          <span class="more">お墓の管理のページへ →</span>
-        </a>
-        <a class="svc-card" href="https://kokonoha.jp/kaitori/">
-          <p class="kw">買取</p>
-          <h3>遺品の買取</h3>
-          <p><span class="nb">貴金属や腕時計、車など、</span><span class="nb">売れる物は買い取り、</span><span class="nb">費用から差し引きます。</span></p>
-          <span class="more">買取のページへ →</span>
-        </a>      </div>
-    </div>
+    </details>
   </div>
 </section>
 
@@ -1144,6 +1140,7 @@
             thanks.style.display = 'block';
             thanks.scrollIntoView({block:'center'});
             if (typeof gtagReportFormConversion === 'function') { gtagReportFormConversion(); }
+            if (typeof window.clarity === 'function') { window.clarity('event', 'form_submit'); }
           }
 
           function encodeForm(){
@@ -1201,6 +1198,39 @@
   </div>
 </section>
 
+<section class="section section-alt" id="services">
+  <div class="wrap">
+    <div class="svc-block" style="margin-top:0;">
+      <p class="svc-title">あわせてご相談いただけるサービス</p>
+      <div class="svc-links">
+        <a class="svc-card" href="https://kokonoha.jp/">
+          <p class="kw">片付け</p>
+          <h3>空き家・実家の片付け</h3>
+          <p><span class="nb">家一軒まるごとの片付けや、</span><span class="nb">ゴミ屋敷の片付けまで。</span><span class="nb">補助金の申請もお手伝いします。</span></p>
+          <span class="more">片付けのページへ →</span>
+        </a>
+        <a class="svc-card" href="https://kokonoha.jp/kusakari/">
+          <p class="kw">草刈り・庭木</p>
+          <h3>実家の草刈り・庭木の手入れ</h3>
+          <p><span class="nb">空き家になった実家の草刈りや</span><span class="nb">庭木の剪定・伐採。</span><span class="nb">定期管理は毎回10%OFFです。</span></p>
+          <span class="more">草刈りのページへ →</span>
+        </a>
+        <a class="svc-card" href="https://kokonoha.jp/ohaka/">
+          <p class="kw">お墓の管理</p>
+          <h3>お墓の掃除・管理</h3>
+          <p><span class="nb">なかなか行けないお墓の掃除や</span><span class="nb">草刈りを代わりに。</span><span class="nb">年間プランもあります。</span></p>
+          <span class="more">お墓の管理のページへ →</span>
+        </a>
+        <a class="svc-card" href="https://kokonoha.jp/kaitori/">
+          <p class="kw">買取</p>
+          <h3>遺品の買取</h3>
+          <p><span class="nb">貴金属や腕時計、車など、</span><span class="nb">売れる物は買い取り、</span><span class="nb">費用から差し引きます。</span></p>
+          <span class="more">買取のページへ →</span>
+        </a>      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="fbrand">一般社団法人 ここのは</div>
   <p>代表理事　矢嶋 隼也｜〒679-0105 兵庫県加西市朝妻町1013-1｜TEL：070-8581-6921</p>
@@ -1219,6 +1249,39 @@
   // 印刷するとき、よくある質問をすべて開く
   window.addEventListener('beforeprint', function(){ document.querySelectorAll('details').forEach(function(d){ d.setAttribute('data-was-open', d.open ? '1' : '0'); d.open = true; }); document.querySelectorAll('img[loading="lazy"]').forEach(function(i){ i.loading = 'eager'; }); });
   window.addEventListener('afterprint', function(){ document.querySelectorAll('details').forEach(function(d){ if (d.getAttribute('data-was-open') === '0') d.open = false; }); });
+</script>
+<script>
+  // Clarity：問い合わせボタンのタップを「どの場所の・どのボタンか」でイベント記録（2026-12-01）
+  // 例：line_tap_price_table / line_tap_price_cta / line_tap_mid_subsidy / line_tap_float / form_submit
+  (function(){
+    function ev(name){ try{ if (typeof window.clarity === 'function') window.clarity('event', name); }catch(e){} }
+    function where(el){
+      if (el.closest('.float-bar')) return 'float';
+      if (el.closest('table.price')) return 'price_table';
+      if (el.closest('.price-cta')) return 'price_cta';
+      if (el.closest('.mid-cta')) { var s = el.closest('section[id]'); return 'mid_' + (s ? s.id : 'x'); }
+      if (el.closest('header.site')) return 'header';
+      if (el.closest('.hero')) return 'hero';
+      if (el.closest('.contact-methods')) return 'contact';
+      var sec = el.closest('section[id]');
+      return sec ? sec.id : 'other';
+    }
+    document.addEventListener('click', function(e){
+      var a = e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      var kind = /lin\.ee|line\.me/.test(h) ? 'line_tap' : /^tel:/.test(h) ? 'tel_tap' : (h === '#form' ? 'form_jump' : '');
+      if (kind) ev(kind + '_' + where(a));
+    }, true);
+    document.querySelectorAll('details.more-cases').forEach(function(d){
+      d.addEventListener('toggle', function(){ if (d.open) ev('more_cases_open'); });
+    });
+    document.querySelectorAll('details.more-faq').forEach(function(d){
+      d.addEventListener('toggle', function(){ if (d.open) ev('more_faq_open'); });
+    });
+    var f = document.getElementById('kokonoha-form');
+    if (f) { var started = false; f.addEventListener('input', function(){ if (!started) { started = true; ev('form_start'); } }); }
+  })();
 </script>
 </body>
 </html>
